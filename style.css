@@ -1,0 +1,162 @@
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR BASE */
+.navbar {
+  width: 100%;
+  background: #0a2540;
+  position: sticky;
+  top: 0px;
+  z-index: 999;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0px auto;
+  padding: 0px 30px;
+  height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+}
+
+.nav-link {
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+  padding: 8px 0px;
+}
+
+.nav-link:hover {
+  color: #4da3ff;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  background: #4da3ff;
+  left: 0px;
+  bottom: 0px;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* HAMBURGER - HIDDEN ON DESKTOP */
+.menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+}
+
+.hamburger span {
+  width: 28px;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 2px;
+  transition: 0.4s;
+}
+
+/* TABLET: 1024px */
+@media (max-width: 1024px) {
+  .nav-container {
+    padding: 0px 25px;
+  }
+  .nav-menu {
+    gap: 25px;
+  }
+  .nav-link {
+    font-size: 16px;
+  }
+}
+
+/* MOBILE: 768px */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 75px;
+    left: -100%;
+    width: 100%;
+    height: calc(100vh - 75px);
+    background: #0a2540;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 60px;
+    gap: 35px;
+    transition: left 0.4s ease;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+
+  /* Show menu when checkbox is checked */
+  .menu-toggle:checked ~ .nav-menu {
+    left: 0px;
+  }
+
+  /* Animate hamburger to X */
+  .menu-toggle:checked ~ .hamburger span:nth-child(1) {
+    transform: rotate(45deg) translate(7px, 7px);
+  }
+  .menu-toggle:checked ~ .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+  .menu-toggle:checked ~ .hamburger span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+  }
+
+  .nav-link {
+    font-size: 20px;
+  }
+}
+
+/* SMALL MOBILE: 480px */
+@media (max-width: 480px) {
+  .nav-container {
+    padding: 0px 20px;
+    height: 65px;
+  }
+  .nav-logo {
+    font-size: 22px;
+  }
+  .nav-menu {
+    top: 65px;
+    height: calc(100vh - 65px);
+  }
+}

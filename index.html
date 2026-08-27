@@ -3,8 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
     <title>Odeyemi Abdulsamad Temitope - Frontend Developer</title>
   </head>
+  <header class="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo">ODEYEMI A.</a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
   <body
     style="
       margin: 0;
@@ -32,7 +53,7 @@
           border: 3px solid #1e88e5;
           margin-bottom: 15px;
         "
-        src="AI PROMPT IMG.png"
+        src="images/AI PROMPT IMG.png"
         alt=""
       />
       <h1 style="margin: 0 0 10px 0; font-size: 32px; letter-spacing: 1px">
@@ -347,15 +368,174 @@
         </div>
       </section>
     </main>
-
-    <!-- Footer -->
-    <footer
-      style="text-align: center; padding: 20px; color: #718096; font-size: 14px"
+    <section
+      id="contact"
+      style="padding: 80px 20px; background: #0a2540; text-align: center"
     >
-      <p style="margin: 0">
-        &copy; Odeyemi Abdulsamad Temitope. All rights reserved.
+      <h2
+        style="
+          color: #ffffff;
+          font-size: 36px;
+          font-weight: 800;
+          margin-bottom: 16px;
+          letter-spacing: 1px;
+        "
+      >
+        GET IN TOUCH
+      </h2>
+      <p
+        style="
+          color: #d1d5db;
+          font-size: 18px;
+          margin-bottom: 50px;
+          max-width: 600px;
+          margin-left: auto;
+          margin-right: auto;
+        "
+      >
+        Have a project in mind or want to collaborate? Let's talk!
       </p>
-    </footer>
+
+      <div
+        style="
+          max-width: 1100px;
+          margin: 0px auto;
+          display: flex;
+          justify-content: center;
+          gap: 30px;
+          flex-wrap: wrap;
+        "
+      >
+        <div
+          style="
+            background: #112e51;
+            padding: 30px 25px;
+            border-radius: 12px;
+            width: 300px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+          "
+        >
+          <div style="font-size: 40px; margin-bottom: 15px">📧</div>
+          <h3 style="color: #ffffff; font-size: 20px; margin-bottom: 10px">
+            Email Me
+          </h3>
+          <a
+            href="mailto:your.email@gmail.com"
+            style="
+              color: #4da3ff;
+              font-size: 16px;
+              text-decoration: none;
+              font-weight: 500;
+            "
+            >abdulsamodoriyomi@gmail.com</a
+          >
+        </div>
+
+        <!-- PHONE CARD -->
+        <div
+          style="
+            background: #112e51;
+            padding: 30px 25px;
+            border-radius: 12px;
+            width: 300px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+          "
+        >
+          <div style="font-size: 40px; margin-bottom: 15px">📱</div>
+          <h3 style="color: #ffffff; font-size: 20px; margin-bottom: 10px">
+            Call Me
+          </h3>
+          <a
+            href="tel:+2349078224969"
+            style="
+              color: #4da3ff;
+              font-size: 16px;
+              text-decoration: none;
+              font-weight: 500;
+            "
+            >+234 9078224869</a
+          >
+        </div>
+        <div
+          style="
+            background: #112e51;
+            padding: 30px 25px;
+            border-radius: 12px;
+            width: 300px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+          "
+        >
+          <div style="font-size: 40px; margin-bottom: 15px">📍</div>
+          <h3 style="color: #ffffff; font-size: 20px; margin-bottom: 10px">
+            Location
+          </h3>
+          <p style="color: #d1d5db; font-size: 16px; font-weight: 500">
+            Lagos, Nigeria
+          </p>
+        </div>
+      </div>
+
+      <div
+        style="
+          margin-top: 50px;
+          display: flex;
+          justify-content: center;
+          gap: 20px;
+          flex-wrap: wrap;
+        "
+      >
+        <a
+          href="https://www.linkedin.com/in/abdulsamod-odeyemi-747257425"
+          target="_blank"
+          style="
+            background: #4da3ff;
+            color: #ffffff;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+          "
+          >LinkedIn</a
+        >
+
+        <a
+          href="/github.https:/com/Sammybob0201"
+          target="_blank"
+          style="
+            background: #ffffff;
+            color: #0a2540;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+          "
+          >GitHub</a
+        >
+
+        <a
+          href="mailto:abdulsamodoriyomi@gmail.com"
+          style="
+            background: transparent;
+            color: #ffffff;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            border: 2px solid #ffffff;
+          "
+          >Email Me</a
+        >
+      </div>
+
+      <!-- FOOTER NOTE -->
+      <p style="color: #94a3b8; font-size: 14px; margin-top: 60px">
+        © 2026 Odeyemi Abdulsamad. All rights reserved.
+      </p>
+    </section>
+
     <script src="index.js"></script>
   </body>
 </html>
